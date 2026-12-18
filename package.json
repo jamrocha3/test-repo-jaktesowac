@@ -1,0 +1,25 @@
+{
+  "name": "test-repo-jaktesowac",
+  "version": "1.0.0",
+  "description": "Projekt testowy z Playwright wspieranym przez AI.",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jamrocha3/test-repo-jaktesowac.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jamrocha3/test-repo-jaktesowac/issues"
+  },
+  "homepage": "https://github.com/jamrocha3/test-repo-jaktesowac#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
